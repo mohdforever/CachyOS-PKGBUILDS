@@ -1,6 +1,6 @@
 pkgbase = davinci-resolve
 	pkgdesc = Professional A/V post-production software suite from Blackmagic Design
-	pkgver = 20.3.1
+	pkgver = 21.0b1
 	pkgrel = 1
 	url = https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion
 	install = davinci-resolve.install
@@ -36,7 +36,7 @@ pkgbase = davinci-resolve
 	conflicts = davinci-resolve-beta
 	conflicts = davinci-resolve-studio-beta
 	options = !strip
-	source = DaVinci_Resolve_20.3.1_Linux.zip::https://swr.cloud.blackmagicdesign.com/DaVinciResolve/v20.3.1/DaVinci_Resolve_20.3.1_Linux.zip?verify=1768072737-S6HJ7ux7JJN5a3a9K7ioXlcu%2BA%2FAQGryDxoBocNcT%2F8%3D
-	sha256sums = d260846741029d07182fb568a98e1fe22fb1eff438b04224f0c5d8a6cd2a3243
+	source = DaVinci_Resolve_21.0b1_Linux.zip::https://swr.cloud.blackmagicdesign.com/DaVinciResolve/v21.0b1-1/DaVinci_Resolve_21.0b1_Linux.zip?verify=1776894373-U9xKFXvVlgFZuO2%2FT%2FbSa%2FNYtXepVkgei%2FF4T1jvLoQ%3D
+	sha256sums = 8d49c7e95a589923d0bac5bd2c72f86742a613b47e1654a9fefcca83e4bf6920
 
 pkgname = davinci-resolve
